@@ -1,3 +1,11 @@
+## Live Deployment & Judge Quickstart
+
+- **Live App:** https://aegis-ops-iota.vercel.app/
+- **Backend Health Check:** https://aegis-ops.onrender.com/health
+- **Demo Access:** Click **1-Click Demo Operator Login** on the landing screen.
+
+> **Note:** The backend runs on Render's free tier, so if it has been idle for 15+ minutes, the first request may take about 1 minute to wake up. Open `/health` or wait briefly for the **Backend Online** badge to turn green.
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------
 # AegisOps — Human-in-the-Loop & Safe Finance/HR Operations Agent
 
 **Hackathon Theme:** Theme 10 — Human-in-the-Loop & Safe Agents
